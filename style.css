@@ -1,0 +1,90 @@
+h1 {
+  color: #7EBAED;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 35px;
+  line-height: 10px;
+  padding: 5px;
+}
+
+img {
+  height: 150px;
+  width: 150px;
+  border-radius: 100px;
+}
+
+body {
+  background-color: #F7F9FC ;
+}
+
+h2 {
+  color: #C394F2;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 25px;
+  text-align: center;
+}
+
+a {
+  color: #8AD4AE;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+p {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: justify;
+  padding: 15px;
+}
+
+div {
+  background-color: #E8E6E6;
+  padding: 20px;
+  margin: 30px auto;
+  margin-left: 10px;
+  margin-right: 10px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+i {
+  text-decoration: none;
+  font-size: 70px;
+  padding: 10px;
+}
+
+#bouton {
+  background-color: white;
+  padding: 1%;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+ul {
+  text-align: center;
+  list-style: none;
+  display: inline-flex;
+  padding: 0;
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
